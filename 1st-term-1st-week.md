@@ -42,7 +42,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 
 ## 実際に作ってみる
 
-先ほど作ったものと同じようなものを作ってみましょう。
+先ほど動かしたものと同じようなものを作ってみましょう。
 
 1. 新しいシーンを作り、保存する
 2. Project ウィンドウの /Assets/Standard Assets/2D/Prefabs 以下の次のアセットをシーンにドラッグ＆ドロップして適当に配置する
@@ -124,4 +124,3 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
     - [1日目：UnityのStandard Assetsで遊ぶ～車編～](http://www.rcc.ritsumei.ac.jp/?p=6421)
     - [スタンダードアセットのEnvironmentを使用して水面を作成する手順](https://xr-hub.com/archives/3452)
     - [Unityでアセットのインポートをし、キャラクターを動かすまで](https://gametukurikata.com/operation/assetimport)
-
