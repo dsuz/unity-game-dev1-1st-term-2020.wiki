@@ -22,6 +22,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
     - Standard Assets 全体については後で説明します
 
 # 各部分の説明
+[![各部分の説明](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg)](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=67s)
 1. Unity の各ウィンドウの説明
 1. 用語の説明
     - アセット
@@ -31,7 +32,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 # Standard Assets（一部）を使ってみる
 
 ## 2D のゲームを実行する
-
+[![2D のゲームを実行する](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg)](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=202s)
 まずは動くものを実行してみましょう。
 
 1. Project ウィンドウの /Assets/Scenes/2dCharacter をダブルクリックして開く
