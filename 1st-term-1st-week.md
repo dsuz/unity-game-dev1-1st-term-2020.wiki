@@ -12,6 +12,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 （※）この授業では Unity 2019.3, Visual Studio 2019 を標準とします
 
 # Standard Asset のパッケージをダウンロードする
+[![Standard Asset のパッケージをダウンロードする](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg)](https://www.youtube.com/watch?v=a7PvUT2ORcg)
 1. Unity Hub を起動し、新しいプロジェクトを作る
     - テンプレートは 2D にすること
     - 誤って 3D にしてしまったとしても後で変更できます
