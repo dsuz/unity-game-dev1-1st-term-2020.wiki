@@ -32,9 +32,9 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 # Standard Assets（一部）を使ってみる
 
 ## 2D のゲームを実行する
-[![2D のゲームを実行する](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg "2D のゲームを実行する")](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=202s)
-
 まずは動くものを実行してみましょう。
+
+[![2D のゲームを実行する](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg "2D のゲームを実行する")](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=202s)
 
 1. Project ウィンドウの /Assets/Scenes/2dCharacter をダブルクリックして開く
 2. Play ボタンをクリックして実行する
@@ -44,8 +44,9 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
       - 左 Ctrl でしゃがむ
 
 ## 実際に作ってみる
-
 先ほど動かしたものと同じようなものを作ってみましょう。
+
+[![実際に作ってみる](http://img.youtube.com/vi/YsfBfU9mTIQ/0.jpg "実際に作ってみる")](https://www.youtube.com/watch?v=YsfBfU9mTIQ)
 
 1. 新しいシーンを作り、保存する
 2. Project ウィンドウの /Assets/Standard Assets/2D/Prefabs 以下の次のアセットをシーンにドラッグ＆ドロップして適当に配置する
