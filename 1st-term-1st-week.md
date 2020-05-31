@@ -68,8 +68,10 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 （※）アサインとは設定でオブジェクトを割り当てるべきところに割り当てること
 
 # Standard Assets 全体を使ってみる
+先ほど使ったものは Standard Assets の一部でしたが、他の部分も見てみましょう。
 
 ## Standard Assets をインポートする
+[![Standard Assets 全体を使ってみる](http://img.youtube.com/vi/KxMDDMk8lWk/0.jpg "Standard Assets 全体を使ってみる")](https://www.youtube.com/watch?v=KxMDDMk8lWk)
 
 1. [Standard Assets](https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-for-unity-2017-3-32351) をダウンロードし、プロジェクトにインポートする
 2. 以下の２つのエラーが出ることを確認する
