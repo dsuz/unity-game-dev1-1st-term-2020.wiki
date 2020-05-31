@@ -12,7 +12,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 （※）この授業では Unity 2019.3, Visual Studio 2019 を標準とします
 
 # Standard Asset のパッケージをダウンロードする
-[![Standard Asset のパッケージをダウンロードする](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg)](https://www.youtube.com/watch?v=a7PvUT2ORcg)
+[![Standard Asset のパッケージをダウンロードする](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg "Standard Asset のパッケージをダウンロードする")](https://www.youtube.com/watch?v=a7PvUT2ORcg)
 1. Unity Hub を起動し、新しいプロジェクトを作る
     - テンプレートは 2D にすること
     - 誤って 3D にしてしまったとしても後で変更できます
@@ -22,7 +22,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
     - Standard Assets 全体については後で説明します
 
 # 各部分の説明
-[![各部分の説明](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg)](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=67s)
+[![各部分の説明](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg "各部分の説明")](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=67s)
 1. Unity の各ウィンドウの説明
 1. 用語の説明
     - アセット
@@ -32,7 +32,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 # Standard Assets（一部）を使ってみる
 
 ## 2D のゲームを実行する
-[![2D のゲームを実行する](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg)](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=202s)
+[![2D のゲームを実行する](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg "2D のゲームを実行する")](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=202s)
 
 まずは動くものを実行してみましょう。
 
