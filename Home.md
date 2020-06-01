@@ -1,2 +1,2 @@
-- 第１ターム
-   - [[1st-term-1st-week]] - Unity の基本操作、Standard Assets
+- [[1st-term-1st-week]] - Unity の基本操作、Standard Assets
+- [[1st-term-2nd-week]] - 物理エンジン・当たり判定・スプライト
