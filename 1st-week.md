@@ -12,7 +12,8 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 （※）この授業では Unity 2019.3, Visual Studio 2019 を標準とします
 
 # Standard Asset のパッケージをダウンロードする
-[![Standard Asset のパッケージをダウンロードする](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg "Standard Asset のパッケージをダウンロードする")](https://www.youtube.com/watch?v=a7PvUT2ORcg)
+簡単な 2D のゲームを作るためのアセット（部品のようなものです）をダウンロードして、Unity のプロジェクトにインポートします。以下の手順でやってみましょう。[解説動画](https://www.youtube.com/watch?v=a7PvUT2ORcg)
+
 1. Unity Hub を起動し、新しいプロジェクトを作る
     - テンプレートは 2D にすること
     - 誤って 3D にしてしまったとしても後で変更できます
@@ -22,7 +23,8 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
     - Standard Assets 全体については後で説明します
 
 # 各部分の説明
-[![各部分の説明](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg "各部分の説明")](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=67s)
+[解説動画](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=67s)
+
 1. Unity の各ウィンドウの説明
 1. 用語の説明
     - アセット
@@ -32,9 +34,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 # Standard Assets（一部）を使ってみる
 
 ## 2D のゲームを実行する
-まずは動くものを実行してみましょう。
-
-[![2D のゲームを実行する](http://img.youtube.com/vi/a7PvUT2ORcg/0.jpg "2D のゲームを実行する")](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=202s)
+まずは動くものを実行してみましょう。[解説動画](https://www.youtube.com/watch?v=a7PvUT2ORcg&t=202s)
 
 1. Project ウィンドウの /Assets/Scenes/2dCharacter をダブルクリックして開く
 2. Play ボタンをクリックして実行する
@@ -44,9 +44,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
       - 左 Ctrl でしゃがむ
 
 ## 実際に作ってみる
-先ほど動かしたものと同じようなものを作ってみましょう。
-
-[![実際に作ってみる](http://img.youtube.com/vi/YsfBfU9mTIQ/0.jpg "実際に作ってみる")](https://www.youtube.com/watch?v=YsfBfU9mTIQ)
+先ほど動かしたものと同じようなものを作ってみましょう。[解説動画](https://www.youtube.com/watch?v=YsfBfU9mTIQ)
 
 1. 新しいシーンを作り、保存する
 2. Project ウィンドウの /Assets/Standard Assets/2D/Prefabs 以下の次のアセットをシーンにドラッグ＆ドロップして適当に配置する
@@ -71,7 +69,7 @@ Unity と Visual Studio がインストールされ、正しくセットアッ�
 先ほど使ったものは Standard Assets の一部でしたが、他の部分も見てみましょう。
 
 ## Standard Assets をインポートする
-[![Standard Assets 全体を使ってみる](http://img.youtube.com/vi/KxMDDMk8lWk/0.jpg "Standard Assets 全体を使ってみる")](https://www.youtube.com/watch?v=KxMDDMk8lWk)
+Standard Assets には他にも3Dゲームを作るためのアセットや、サンプルとして動くものがたくさん入っています。以下の手順でアセット ストアからダウンロードしてインポートし、動かしてみましょう。[解説動画](https://www.youtube.com/watch?v=KxMDDMk8lWk)
 
 1. [Standard Assets](https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-for-unity-2017-3-32351) をダウンロードし、プロジェクトにインポートする
 2. 以下の２つのエラーが出ることを確認する
