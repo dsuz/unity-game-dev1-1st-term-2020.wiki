@@ -1,4 +1,7 @@
 # 今回のテーマ
+
+[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/VYij9Rac2Dg)
+
 今回は、次のような「ブロック崩しの基本形」を作ります。
 
 ![](https://user-images.githubusercontent.com/4126881/83445636-48ac9980-a488-11ea-9844-6a51c374dc2b.gif)
@@ -17,6 +20,8 @@
 以上を組み合わせることで、ブロック崩しの基本形を作ります。
 
 # Sprite アセットを使う
+
+[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/VXdFooB0Dms)
 
 Sprite アセットは「画像 (image)」です。これと Sprite Renderer コンポーネントを組み合わせることで、画像を画面に表示することができます。以下をやってみましょう。
 
@@ -37,6 +42,8 @@ Sprite アセットは「画像 (image)」です。これと Sprite Renderer コ
 
 # Rigidbody & Collider コンポーネントを使う
 
+[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/E4g6BkmSs9w)
+
 Rigidbody コンポーネントには、オブジェクトに力学的な挙動をさせる（例：重力により落ちる）機能を与えます。Collider コンポーネントは、オブジェクトに当たり判定をさせる機能を与え、当たり判定の範囲を設定することができます。以下をやってみて、それらの動きを見ていきましょう。
 
 1. Ball オブジェクトに Rigidbody 2D コンポーネントを追加 (Add Component) する
@@ -56,6 +63,8 @@ Rigidbody コンポーネントには、オブジェクトに力学的な挙動�
 <img src="https://user-images.githubusercontent.com/4126881/57290518-878ee500-70f8-11e9-92c0-a67da577eb36.png" width="300" />
 
 # Physics Material アセットを使う
+
+[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/mC6P6UkzcYQ)
 
 Physics Material アセットを使うことで、衝突時の反発係数・摩擦係数を変えることができます。以下をやることで、これらの係数を変えた時に動きがどのように変わるかを見ていきましょう。
 
