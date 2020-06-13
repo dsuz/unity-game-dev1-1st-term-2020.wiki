@@ -90,6 +90,8 @@ Rigidbody 2D, Circle Collider 2D, Box Collider 2D コンポーネントの設定
 - [Box Collider 2D](https://docs.unity3d.com/ja/current/Manual/class-BoxCollider2D.html)
 
 # ブロック崩しの基本を作る
+[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/AH1Rhm-WERg)
+
 ブロック崩しの基本形として、以下を作る。
 
 1. 上・左右を囲む壁
