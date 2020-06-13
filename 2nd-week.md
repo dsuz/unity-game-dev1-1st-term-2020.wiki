@@ -132,7 +132,12 @@ Rigidbody 2D, Circle Collider 2D, Box Collider 2D コンポーネントの設定
 
 先ほど作った Bouncy アセットをボールに設定する。
 
+# スクリプト コンポーネントの解説
+[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/2OULkTrd_AY)
+
 # まとめ
+[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/61L5f1Bz7lI)
+
 - コンポーネント
   - Rigidbody 2D
   - Collider 2D
