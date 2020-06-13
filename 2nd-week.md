@@ -1,6 +1,6 @@
 # 今回のテーマ
 
-[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/VYij9Rac2Dg)
+[解説動画（Ctrl + 左クリックで別タブで開く）](https://youtu.be/VYij9Rac2Dg)
 
 今回は、次のような「ブロック崩しの基本形」を作ります。
 
@@ -21,7 +21,7 @@
 
 # Sprite アセットを使う
 
-[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/VXdFooB0Dms)
+[解説動画（Ctrl + 左クリックで別タブで開く）](https://youtu.be/VXdFooB0Dms)
 
 Sprite アセットは「画像 (image)」です。これと Sprite Renderer コンポーネントを組み合わせることで、画像を画面に表示することができます。以下をやってみましょう。
 
@@ -42,7 +42,7 @@ Sprite アセットは「画像 (image)」です。これと Sprite Renderer コ
 
 # Rigidbody & Collider コンポーネントを使う
 
-[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/E4g6BkmSs9w)
+[解説動画（Ctrl + 左クリックで別タブで開く）](https://youtu.be/E4g6BkmSs9w)
 
 Rigidbody コンポーネントには、オブジェクトに力学的な挙動をさせる（例：重力により落ちる）機能を与えます。Collider コンポーネントは、オブジェクトに当たり判定をさせる機能を与え、当たり判定の範囲を設定することができます。以下をやってみて、それらの動きを見ていきましょう。
 
@@ -64,7 +64,7 @@ Rigidbody コンポーネントには、オブジェクトに力学的な挙動�
 
 # Physics Material アセットを使う
 
-[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/mC6P6UkzcYQ)
+[解説動画（Ctrl + 左クリックで別タブで開く）](https://youtu.be/mC6P6UkzcYQ)
 
 Physics Material アセットを使うことで、衝突時の反発係数・摩擦係数を変えることができます。以下をやることで、これらの係数を変えた時に動きがどのように変わるかを見ていきましょう。
 
@@ -90,7 +90,7 @@ Rigidbody 2D, Circle Collider 2D, Box Collider 2D コンポーネントの設定
 - [Box Collider 2D](https://docs.unity3d.com/ja/current/Manual/class-BoxCollider2D.html)
 
 # ブロック崩しの基本を作る
-[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/AH1Rhm-WERg)
+[解説動画（Ctrl + 左クリックで別タブで開く）](https://youtu.be/AH1Rhm-WERg)
 
 ブロック崩しの基本形として、以下を作る。
 
@@ -133,10 +133,10 @@ Rigidbody 2D, Circle Collider 2D, Box Collider 2D コンポーネントの設定
 先ほど作った Bouncy アセットをボールに設定する。
 
 # スクリプト コンポーネントの解説
-[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/2OULkTrd_AY)
+[解説動画（Ctrl + 左クリックで別タブで開く）](https://youtu.be/2OULkTrd_AY)
 
 # まとめ
-[解説動画（Ctrl + 右クリックで別タブで開く）](https://youtu.be/61L5f1Bz7lI)
+[解説動画（Ctrl + 左クリックで別タブで開く）](https://youtu.be/61L5f1Bz7lI)
 
 - コンポーネント
   - Rigidbody 2D
