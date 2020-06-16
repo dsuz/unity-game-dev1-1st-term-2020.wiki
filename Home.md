@@ -1,2 +1,3 @@
 - [[1st-week]] - Unity の基本操作、Standard Assets
-- [[2nd-week]] - 物理エンジン・当たり判定・スプライト
+- [[2nd-week]] - 物理エンジン・当たり判定 (Collider)・スプライト
+- [[3rd-week]] - タグ・プレハブ・トリガー・親子関係
