@@ -87,7 +87,7 @@
 注）「親子関係」なのはオブジェクトではなく、実際は Transform が親子関係になっている。
 
 # その他のトピック
-[解説動画](https://youtu.be/NVSC-JEb16U)
+[解説動画1](https://youtu.be/NVSC-JEb16U) [解説動画2](https://youtu.be/xu82QbjVua0)
 
 - プロジェクトを Hub のリストから消して、もう一度リストに追加して開く
 - プロジェクトの名前を変える
