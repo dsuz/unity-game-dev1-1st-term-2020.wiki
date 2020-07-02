@@ -4,7 +4,7 @@
 2. スプライトを入れ替える
 3. アニメーションさせる
 
-# プロジェクトの準備
+## プロジェクトの準備
 
 - 前回までのプロジェクトが<u>ある</u>人は、[4th_week_assets.unitypackage](https://github.com/dsuz/unity-game-dev1-1st-term-2020/raw/master/UnityPackages/4th_week_assets.unitypackage) をプロジェクトにインポートする
 - 前回までのプロジェクトが<u>ない</u>人は、新しくプロジェクトを作って [3rd_week_finish.unitypackage](https://github.com/dsuz/unity-game-dev1-1st-term-2020/raw/master/UnityPackages/3rd_week_finish.unitypackage) をプロジェクトにインポートすれば、「前回終了時のプロジェクト」になる
@@ -149,4 +149,3 @@ Order in Layer は小さい数字ほど後ろに表示される。Sorting Layer 
 今回の作業の後は、以下のようなステージができるはずです。どんどん手を加えてオリジナルなステージにしていきましょう。
 
 ![](https://user-images.githubusercontent.com/4126881/86373180-15933b00-bcbe-11ea-99cf-62e0fd2605f7.gif)
-
