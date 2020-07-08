@@ -152,3 +152,16 @@ Order in Layer は小さい数字ほど後ろに表示される。Sorting Layer 
 今回の作業の後は、以下のようなステージができるはずです。どんどん手を加えてオリジナルなステージにしていきましょう。
 
 ![](https://user-images.githubusercontent.com/4126881/86373180-15933b00-bcbe-11ea-99cf-62e0fd2605f7.gif)
+
+# 参考資料
+
+- AudioSource コンポーネント
+  - Unity の教科書: 4-7, 8-5-4
+- OnCollisionEnter2D, OnTriggerEnter2D
+  - Unity の教科書: 6-9, 8-5-2 ※ただし3Dなので2Dに読み替える必要がある
+  - 楽しく学ぶ Unity 2D超入門講座: Chapter4 4.3, 4.6~4.8
+
+スプライトについては、紹介している書籍ではこれについて詳しく書いているものがなかったため、検索などして資料を見つけてください。いくつか以下に挙げておきます。
+
+1. [スプライトエディター](https://docs.unity3d.com/ja/2018.4/Manual/SpriteEditor.html)
+2. [Sprite Renderer コンポーネント](https://docs.unity3d.com/ja/2018.4/Manual/class-SpriteRenderer.html)
