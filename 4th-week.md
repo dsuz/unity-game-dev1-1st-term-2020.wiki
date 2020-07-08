@@ -1,4 +1,4 @@
-# 今回のテーマ
+# 今回のテーマ [動画](https://youtu.be/TfLah41HfIE)
 
 1. 音を鳴らす
 2. スプライトを入れ替える
@@ -9,7 +9,7 @@
 - 前回までのプロジェクトが<u>ない</u>人は、新しくプロジェクトを作って [3rd_week_finish.unitypackage](https://github.com/dsuz/unity-game-dev1-1st-term-2020/raw/master/UnityPackages/3rd_week_finish.unitypackage) をプロジェクトにインポートすれば、「前回終了時のプロジェクト」になる
   - 作業対象のシーンは /Assets/Scenes/GameScene です
 
-# BGM を鳴らす
+# BGM を鳴らす [動画](https://youtu.be/rr1b_mKA1RI)
 
 Audio Source コンポーネントを使って音を鳴らす方法を学びます。まずは BGM を鳴らしてみましょう。
 
@@ -29,7 +29,7 @@ Audio Source コンポーネントを使って音を鳴らす方法を学びま�
 
 BGM2 という AudioClip アセットがプロジェクト内にあります。BGM1 の代わりに BGM2 を流してみましょう。
 
-# 効果音を鳴らす
+# 効果音を鳴らす [動画](https://youtu.be/vRW-wTaeG5s)
 
 次は、BGM と同じように Audio Source コンポーネントを使って効果音を鳴らします。BGM との違いは、「勝手に流れるのではなく、何かが起きた時に音が流れる」ということです。以下のようにして設定していきます。
 
@@ -41,7 +41,7 @@ BGM2 という AudioClip アセットがプロジェクト内にあります。B
 
 この状態でシーンを実行すると、ボールが何かにぶつかると効果音が鳴る。効果音を鳴らす処理は BallController に追記されている。
 
-# OnCollisionEnter2D と OnTriggerEnter2D
+# OnCollisionEnter2D と OnTriggerEnter2D [動画](https://youtu.be/zchBwkqQIgA)
 
 `void OnCollisionEnter2D(Collision2D collision)` は、「衝突した時に呼ばれる関数」です。これは決められた通りに書くと、衝突した時に自動的に呼ばれます。決められた通りに書かなければならないので、書くときは Visual Studio の自動補完機能を使いましょう。
 
@@ -71,7 +71,7 @@ coin2 という AudioClip アセットがプロジェクト内にあります。
 
 ヒント：タグと if 文を使う必要があります。また、[まだ扱っていないやり方](https://unity-guide.moon-bear.com/serialize-field/)を使って別々の音を管理する必要があります。
 
-# スプライトを入れ替える1
+# スプライトを入れ替える1 [動画](https://youtu.be/IVYRjwg-SD0)
 
 現時点ではシンプルなブロック等で作っているが、これらのスプライトを入れ替えることにより見た目を良くしていきましょう。ただし、他のスプライトを使う際にはサイズなど考慮すべき事があるため、以下の手順でそれらを試していきましょう。
 
@@ -87,7 +87,7 @@ coin2 という AudioClip アセットがプロジェクト内にあります。
 
 これで同じ大きさのブロックになった。
 
-# スプライトを入れ替える2
+# スプライトを入れ替える2 [動画](https://youtu.be/0g02dT3RgJ4)
 
 次に壁のスプライトを入れ替える。
 
@@ -118,7 +118,7 @@ Sprite アセットはスプライトシートとして「一枚の画像に複�
 
 Sprite は一枚の絵として (Draw Mode = Simple) だけでなく、タイルのように複数の絵をつなげて (Draw Mode = Tiled) 表示させることもできる。
 
-# 背景をつける
+# 背景をつける [動画](https://youtu.be/DwKxVzWwXkY)
 
 BKG01 アセットをシーンビュー上にドラッグ＆ドロップする。適当に位置を調整して、ちょうどよくカメラに収まるようにする。ここで背景によってブロック等が隠れてしまうので、BKG01 オブジェクトの Sprite Renderer コンポーネントに対して、以下のように Order in Layer を -1 に設定すると、背景が後ろに表示される。
 
@@ -152,4 +152,3 @@ Order in Layer は小さい数字ほど後ろに表示される。Sorting Layer 
 今回の作業の後は、以下のようなステージができるはずです。どんどん手を加えてオリジナルなステージにしていきましょう。
 
 ![](https://user-images.githubusercontent.com/4126881/86373180-15933b00-bcbe-11ea-99cf-62e0fd2605f7.gif)
-
