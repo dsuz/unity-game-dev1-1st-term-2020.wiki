@@ -3,3 +3,4 @@
 - [[3rd-week]] - タグ・プレハブ・トリガー・親子関係
 - [[4th-week]] - Audio Source, Sprite
 - [[5th-week]] - オブジェクトを取得する (GameObject.Find)、コンポーネントを取得する(GetComponent)
+- [[6th-week]] - UI (Text)、様々な機能を追加する
