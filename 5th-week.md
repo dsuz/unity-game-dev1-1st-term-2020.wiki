@@ -57,9 +57,9 @@ Rigidbody2D を取り出した後は、その取り出した変数に対して R
 
 ## 発展課題（各10点）
 
-1. Ball が GrayRightWall に接触または衝突した時に、いずれかのブロックの色を変えるようにプログラムを変更せよ
+5. Ball が GrayRightWall に接触または衝突した時に、いずれかのブロックの色を変えるようにプログラムを変更せよ
    - ヒント: SpriteRenderer コンポーネントを使う
-2. タグ ActionWallTag を追加し、RedLeftWall と BlueRightWall にそれを設定せよ。そして GameObject.FindGameObjectsWithTag() 関数を使って ActionWallTag が設定されたオブジェクトをすべて検索・取得して、それら全てになんらかの命令（例：弾かれる、色が変わる）を実行せよ
+6. タグ ActionWallTag を追加し、RedLeftWall と BlueRightWall にそれを設定せよ。そして GameObject.FindGameObjectsWithTag() 関数を使って ActionWallTag が設定されたオブジェクトをすべて検索・取得して、それら全てになんらかの命令（例：弾かれる、色が変わる）を実行せよ
 
 # 得点を管理する
 
