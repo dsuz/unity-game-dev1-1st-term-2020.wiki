@@ -48,14 +48,14 @@ Rigidbody2D を取り出した後は、その取り出した変数に対して R
 4. GameObject GameObject.FindObjectOfType(Type type) - コンポーネント名で検索し、そのコンポーネントがアタッチされた GameObject のうち最初に見つかったものを返す
 5. GameObject[] GameObject.FindObjectsOfType(Type type) - コンポーネント名で検索し、そのコンポーネントがアタッチされた GameObject すべてを配列で返す
 
-## 課題
+## 課題（各5点）
 
 1. 現在は BlueLeftWall が左に弾かれるが、それに代わって RedLeftWall が弾かれるようにプログラムを変更せよ
 2. RedLeftWall が右に弾かれるようにプログラムを変更せよ
 3. GrayRightWall にアタッチされているコライダーをトリガーモードにし、Ball が GrayRightWall に「接触」した時に RedLeftWall が弾かれるようにプログラムを変更せよ
 4. Ball が GrayRightWall に接触した時に RedLeftWall は右に、BlueLeftWall は左に弾かれるようにプログラムを変更せよ
 
-## 発展課題
+## 発展課題（各10点）
 
 1. Ball が GrayRightWall に接触または衝突した時に、いずれかのブロックの色を変えるようにプログラムを変更せよ
    - ヒント: SpriteRenderer コンポーネントを使う
