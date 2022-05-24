@@ -145,7 +145,7 @@ Order in Layer は小さい数字ほど後ろに表示される。Sorting Layer 
 3. Sprite を入れ替えるという作業に慣れておきましょう
 4. Sprite はスプライトシートとして提供されることもあります
    - その場合は Sprite Editor を使って自分で Slice しなければならないこともよくあります
-5. Sprite の大きさが合わない場合は Pixels Per Unity を調整しましょう
+5. Sprite の大きさが合わない場合は Pixels Per Unit を調整しましょう
 6. Sprite の表示の仕方は Simple と Tiled があります
 7. Sprite の表示順序は Order in Layer で制御できます
 
