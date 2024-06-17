@@ -54,7 +54,7 @@ Space: 台を揺らす
    - [UnityのuGUIで外部フォントを使う](https://qiita.com/shundroid/items/6f93548f889f56d737c2)
    - [【Unity開発】好みのフォントに変更して玄人感を出す方法](https://freesworder.net/unity-font-change/)
 
-## 発展課題
+## 課題 3 発展課題
 
 TextMesh Pro でさらに文字を装飾してみましょう。
 
@@ -82,7 +82,7 @@ BallController.Update() でその処理をしています。
 
 KillzoneController でその処理をしています。
 
-## 課題
+## 課題 4
 
 スペースキーを押してボールに力を加えた後、数秒間はスペースキーを押してもボールに力が加わらず、数秒経ったらまたスペースを押してボールに力を加えることができるようにしてみましょう。
 
